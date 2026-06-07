@@ -1,0 +1,20 @@
+[project]
+name = "research-agent"
+version = "0.1.0"
+description = "Multi-agent academic research system powered by Claude"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic",
+    "httpx",
+    "rich",
+    "pydantic>=2.0",
+    "feedparser",
+    "python-dotenv",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
